@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BRISINAYA | Fashion & Lifestyle</title>
+
+<!-- Favicon -->
+<link rel="icon" href="logo.png">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* Sidebar */
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:250px;
+    height:100%;
+    background:linear-gradient(180deg,#111,#1c1c1c);
+    padding:20px;
+    overflow-y:auto;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:800;
+    letter-spacing:2px;
+    color:#ffcc00;
+}
+
+.sidebar a{
+    display:block;
+    padding:12px;
+    margin:10px 0;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#ffcc00;
+    color:black;
+}
+
+/* Main Content */
+.main{
+    margin-left:270px;
+    padding:30px;
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:800;
+    color:#ffcc00;
+}
+
+.social-icons a{
+    color:white;
+    margin-left:15px;
+    font-size:22px;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:#ffcc00;
+}
+
+/* Hero */
+.hero{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.hero img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.hero h1{
+    font-size:45px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.7;
+    color:#ccc;
+}
+
+/* Sections */
+section{
+    margin-top:70px;
+}
+
+section h2{
+    font-size:32px;
+    margin-bottom:20px;
+    color:#ffcc00;
+}
+
+.box{
+    background:#1c1c1c;
+    padding:25px;
+    border-radius:15px;
+    line-height:1.8;
+}
+
+/* Services List */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service-box{
+    background:#222;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.service-box:hover{
+    background:#ffcc00;
+    color:black;
+}
+
+.service-box i{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+/* Lists */
+ul{
+    padding-left:20px;
+}
+
+ul li{
+    margin-bottom:10px;
+}
+
+/* Footer */
+.footer{
+    margin-top:80px;
+    text-align:center;
+    color:#aaa;
+    font-size:14px;
+}
+
+/* Responsive */
+@media screen and (max-width:768px){
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+    .main{
+        margin-left:0;
+        padding:20px;
+    }
+    .hero{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar Menu -->
+<div class="sidebar">
+    <h2>BRISINAYA</h2>
+    <a href="#home"><i class="fa fa-home"></i> Home</a>
+    <a href="#about"><i class="fa fa-circle-info"></i> About & Terms</a>
+    <a href="#services"><i class="fa fa-gift"></i> Services</a>
+    <a href="#delivery"><i class="fa fa-motorcycle"></i> Delivery</a>
+    <a href="#contact"><i class="fa fa-phone"></i> Contact</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+<!-- Header -->
+<div class="header">
+    <div class="logo">BRISINAYA</div>
+    <div class="social-icons">
+        <a href="https://www.facebook.com/share/16bgLd2o2r/" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://whatsapp.com/dl/" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@shopnovawears?_r=1&_t=ZS-92VzRWLBNd1" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+</div>
+
+<!-- Home -->
+<section id="home" class="hero">
+    <div>
+        <h1>Fashion That Inspires Confidence</h1>
+        <p>
+            BRISINAYA is a premium fashion brand in Nepal, delivering top-quality apparel and lifestyle products.
+            We focus on modern trends, comfort, and originality. Our mission is to make you feel confident and
+            stylish, every day.
+        </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521334884684-d80222895322" alt="Fashionable clothing">
+</section>
+
+<!-- About & Terms -->
+<section id="about">
+    <h2>About BRISINAYA & Terms</h2>
+    <div class="box">
+        <p>
+            BRISINAYA is dedicated to providing high-quality fashion across Nepal. We believe in customer satisfaction,
+            prompt delivery, and maintaining trust with every order.
+        </p>
+
+        <h3 style="margin-top:20px;color:#ffcc00;">Terms & Conditions</h3>
+        <ul>
+            <li>All orders must have accurate delivery information.</li>
+            <li>Product images and descriptions are as accurate as possible; slight variations may occur.</li>
+            <li>Orders cannot be canceled after shipment.</li>
+            <li>Damaged products must be reported within 24 hours for refunds or replacements.</li>
+            <li>BRISINAYA reserves the right to update terms at any time.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <i class="fa fa-tshirt"></i>
+            <h3>Premium Clothing</h3>
+            <p>High-quality apparel including casual wear, formal outfits, and trending fashion for men and women.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa fa-star"></i>
+            <h3>Exclusive Collections</h3>
+            <p>Seasonal collections curated to match modern trends and original designs that stand out.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa fa-truck"></i>
+            <h3>Fast Delivery</h3>
+            <p>Nationwide delivery across Nepal with tracking and reliable service. Inside Kathmandu within 2 days.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa fa-shield-alt"></i>
+            <h3>Secure Payments</h3>
+            <p>Safe and convenient payment options including cash on delivery, digital wallets, and bank transfers.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa fa-gift"></i>
+            <h3>Gift & Loyalty Services</h3>
+            <p>Special gift wrapping and loyalty rewards for returning customers to make shopping enjoyable.</p>
+        </div>
+        <div class="service-box">
+            <i class="fa fa-headset"></i>
+            <h3>Customer Support</h3>
+            <p>24/7 support to answer queries, assist with orders, and provide fashion advice for our valued clients.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Delivery -->
+<section id="delivery">
+    <h2>Delivery Information</h2>
+    <div class="box">
+        <ul>
+            <li>🚚 Nationwide delivery across Nepal.</li>
+            <li>📍 Inside Kathmandu: 2-day delivery guarantee.</li>
+            <li>🎁 Late deliveries within Kathmandu: free shipping + gift for inconvenience.</li>
+            <li>🔄 Damaged items must be reported within 24 hours for replacement or refund.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="box">
+        <p><strong>📞 Phone:</strong> +977 9762664139</p>
+        <p><strong>📧 Email:</strong> brisinaya@gmail.com</p>
+        <p><strong>🌐 Facebook:</strong> <a href="https://www.facebook.com/share/16bgLd2o2r/" target="_blank" style="color:#ffcc00;">BRISINAYA</a></p>
+        <p><strong>💬 WhatsApp:</strong> <a href="https://wa.me/9779762664139" target="_blank" style="color:#ffcc00;">Chat Now</a></p>
+        <p><strong>🎵 TikTok:</strong> <a href="https://www.tiktok.com/@shopnovawears?_r=1&_t=ZS-92VzRWLBNd1" target="_blank" style="color:#ffcc00;">@shopnovawears</a></p>
+    </div>
+</section>
+
+<div class="footer">
+    © 2025 BRISINAYA. All Rights Reserved.
+</div>
+
+</div>
+
+</body>
+</html>     <!-- Original section (with table plants) -->
+<!-- <img src="table-plants.jpg" alt="Table Plants" class="featured-image"> -->
+
+<!-- Updated section (with girls' clothes or placeholder) -->
+<img src="girls-clothes.jpg" alt="Girls Clothes" class="featured-image">                                                                                                                                    
